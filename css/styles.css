@@ -1,15 +1,15 @@
 /* ============================================
-   EDSON SERVIÇOS - ESTILOS AMARELO E PRETO
+   EDSON SERVIÇOS - ESTILOS AZUL E BRANCO
    ============================================ */
 
 :root {
-    --primary: #FFC107;
-    --primary-dark: #FFB300;
-    --secondary: #000000;
+    --primary: #0066CC;
+    --primary-dark: #0052A3;
+    --secondary: #FFFFFF;
     --light: #F5F5F5;
     --text-dark: #333333;
     --text-light: #666666;
-    --white: #FFFFFF;
+    --white: #000000;
     --border-color: #EEEEEE;
     --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
     --shadow-hover: 0 8px 25px rgba(0, 0, 0, 0.15);
